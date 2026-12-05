@@ -28,7 +28,7 @@ jobs:
         run: python -m compileall -q pixelpost
 
       - name: Run tests with JUnit XML report
-        run: pytest --junitxml=test-results.xml
+        run: python -m pytest --junitxml=test-results.xml
 
       - name: Upload test results artifact
         if: always()
